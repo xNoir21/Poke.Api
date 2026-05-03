@@ -1,3 +1,6 @@
 <Solution>
+    <Project Path="Poke.Api.Application/Poke.Api.Application.csproj"/>
+    <Project Path="Poke.Api.Domain/Poke.Api.Domain.csproj"/>
+    <Project Path="Poke.Api.Infrastructure/Poke.Api.Infrastructure.csproj"/>
     <Project Path="Poke.Api/Poke.Api.csproj"/>
 </Solution>
